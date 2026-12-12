@@ -1,0 +1,2 @@
+#!/bin/sh
+exec multilog t s250000 n8 /data/log/dbus-easywallbox

@@ -1,0 +1,18 @@
+{
+  "address": "AA:BB:CC:DD:EE:FF",
+  "pairing_pin": "",
+  "auth_pin": "",
+  "device_instance": 40,
+  "custom_name": "easyWallbox 7.4 kW",
+  "position": 1,
+  "phase": 3,
+  "maximum_current": 32,
+  "solar_grid_service": "com.victronenergy.grid.YOUR_METER",
+  "solar_minimum_power": 1800,
+  "solar_reserve_power": 100,
+  "solar_interval_seconds": 15,
+  "poll_seconds": 5,
+  "stale_seconds": 20,
+  "serial": "",
+  "service_suffix": "ble"
+}

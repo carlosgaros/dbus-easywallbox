@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.sh text eol=lf
+run text eol=lf
+log-run text eol=lf
+*.bat text eol=crlf

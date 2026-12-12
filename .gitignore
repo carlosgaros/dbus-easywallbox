@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+config.json
+energy.json
+logs/
+*.log
+backup*/
+service/
+dpm-toggle-test*

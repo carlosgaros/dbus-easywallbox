@@ -1,0 +1,11 @@
+Protocol references and acknowledgements
+
+BLE message formats and telemetry mapping were informed by:
+- https://github.com/mihaistana/easywallbox (Apache-2.0)
+- https://github.com/paolofaz/Easywallbox---Esphome (MIT)
+
+The Venus OS EV charger interface is documented by the Victron GUI source:
+https://github.com/victronenergy/gui-v2
+
+This project does not bundle upstream applications, firmware or Victron libraries.
+It is a community integration, not an official product of those manufacturers.
