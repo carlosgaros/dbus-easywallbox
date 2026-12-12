@@ -101,6 +101,10 @@ python -m unittest discover -p 'test_*.py' -v
 
 Fifteen tests cover framing, telemetry, current validation, energy continuity and solar calculations. Do not publish `config.json`, logs, charger QR codes or installation identifiers when reporting an issue. Hardware reports should include firmware version, model, observed behavior and redacted replies.
 
+## Support the project
+
+If this project helps you, you can [🍺 buy me a beer](https://paypal.me/carlosgaros) via PayPal. Thank you for supporting further development!
+
 ## Acknowledgements
 
 BLE protocol research: [mihaistana/easywallbox](https://github.com/mihaistana/easywallbox) and [paolofaz/Easywallbox---Esphome](https://github.com/paolofaz/Easywallbox---Esphome). Native EV paths and status values: [Victron gui-v2](https://github.com/victronenergy/gui-v2). See [NOTICE](NOTICE).

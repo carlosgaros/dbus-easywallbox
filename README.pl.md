@@ -90,3 +90,7 @@ Siedem dodatkowych testów w `test_solar.py` obejmuje minimalną moc, uzupełnia
 ## Znane ograniczenie DPM
 
 Krótki test flagi DPM 0 → 1 → 0 został zaakceptowany przez testowane firmware, ale nie odblokował zatrzymanej sesji. To nie jest rozwiązanie problemu START/STOP. Instrukcja wymaga DPM Off bez zainstalowanego czujnika; sterownik nie emuluje czujnika.
+
+## Kup mi piwo 🍺
+
+Jeśli projekt Ci się przydaje, możesz [postawić mi piwo przez PayPal](https://paypal.me/carlosgaros). Dzięki za wsparcie dalszego rozwoju!
