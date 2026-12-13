@@ -1,6 +1,6 @@
 # easyWallbox BLE dla Venus OS — 0.2.0
 
-Sprawdzony na Venus OS **3.81**, NanoPi, z firmware easyWallbox **1.2.66**. Sterownik komunikuje się bezpośrednio przez BlueZ i wystawia natywną usługę `com.victronenergy.evcharger.easywallbox_ble`. Nie wymaga ESP32 ani bibliotek instalowanych przez pip.
+Sprawdzony na Venus OS **3.81**, MultiPlus GX, z firmware easyWallbox **1.2.66**. Sterownik komunikuje się bezpośrednio przez BlueZ i wystawia natywną usługę `com.victronenergy.evcharger.easywallbox_ble`. Nie wymaga ESP32 ani bibliotek instalowanych przez pip.
 
 ## Stan wdrożenia
 
@@ -20,7 +20,7 @@ GUIv2 standardowo pokazuje kafelek EVCS po prawej. Połączenie z „Obciążeni
 
 **W tej wersji** energia oraz czas sesji są obliczane przez sterownik z kolejnych świeżych pomiarów. Całkowity licznik zaczyna się przy instalacji sterownika — nie jest historycznym licznikiem ładowarki. Przerwy w komunikacji nie są uzupełniane szacunkami. Stan liczników zapisuje się co minutę i przy poprawnym zatrzymaniu usługi. Licznik sesji zeruje się dla nowej sesji po co najmniej 60 s potwierdzonego odłączenia kabla. To ograniczenie względem oryginalnej stacji Victron.
 
-## Pliki na NanoPi
+## Pliki na MultiPlus GX
 
 ```text
 /data/dbus-easywallbox/       kod, config.json, energy.json
@@ -50,11 +50,11 @@ svc -d /service/dbus-easywallbox
 svc -u /service/dbus-easywallbox
 ```
 
-Autostart jest skonfigurowany; nie restartowano całego NanoPi w celu jego testu. Sterownik ponawia połączenie BLE po błędzie, lecz nie powtarza automatycznie zapisów sterujących. Po 20 s bez aktualnej telemetrii pomiary są unieważniane i sterowanie blokowane. Panel PC i aplikacja telefonu powinny pozostać rozłączone, gdy BLE obsługuje Venus OS.
+Autostart jest skonfigurowany; nie restartowano całego MultiPlus GX w celu jego testu. Sterownik ponawia połączenie BLE po błędzie, lecz nie powtarza automatycznie zapisów sterujących. Po 20 s bez aktualnej telemetrii pomiary są unieważniane i sterowanie blokowane. Panel PC i aplikacja telefonu powinny pozostać rozłączone, gdy BLE obsługuje Venus OS.
 
 ## Walidacja i źródła
 
-Osiem testów lokalnych sprawdza składanie ramek, interpretację odczytów, ograniczenia prądu i zachowanie liczników przy utracie połączenia. Na NanoPi potwierdzono import modułów, uruchomienie usługi, parowanie i monitoring. W odchudzonej instalacji Venus OS nie ma modułu unittest; testy jednostkowe uruchomiono na PC.
+Osiem testów lokalnych sprawdza składanie ramek, interpretację odczytów, ograniczenia prądu i zachowanie liczników przy utracie połączenia. Na MultiPlus GX potwierdzono import modułów, uruchomienie usługi, parowanie i monitoring. W odchudzonej instalacji Venus OS nie ma modułu unittest; testy jednostkowe uruchomiono na PC.
 
 - Protokół BLE: https://github.com/mihaistana/easywallbox
 - Mapowanie telemetrii: https://github.com/paolofaz/Easywallbox---Esphome

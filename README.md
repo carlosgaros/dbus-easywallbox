@@ -23,7 +23,7 @@ flowchart LR
 - Single-phase load assigned to L3; example position is AC-in, on the grid side.
 - Runit supervision, rotating logs, and boot setup through `/data/rc.local`.
 
-Tested on **NanoPi, Venus OS 3.81, Python 3.12 and easyWallbox firmware 1.2.66**. Monitoring and manual current changes were tested on hardware. Solar calculations were unit-tested and checked against live meter data; behavior under changing daytime PV still needs observation.
+Tested on **MultiPlus GX, Venus OS 3.81, Python 3.12 and easyWallbox firmware 1.2.66**. Monitoring and manual current changes were tested on hardware. Solar calculations were unit-tested and checked against live meter data; behavior under changing daytime PV still needs observation.
 
 ## Installation
 
